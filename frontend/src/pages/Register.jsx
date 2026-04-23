@@ -17,7 +17,7 @@ function Register() {
 
   const handleSubmit = async () => {
     try {
-      await axios.post("http://localhost:5000/api/users/register", form);
+      await axios.post("https://student-grievance-system-vpsy.onrender.com/api/users/register", form);
       alert("Registered Successfully");
       navigate("/");
     } catch (err) {

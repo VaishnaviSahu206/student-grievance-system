@@ -19,7 +19,7 @@ function Dashboard() {
   // FETCH
   const fetchGrievances = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/grievances", {
+      const res = await axios.get("https://student-grievance-system-vpsy.onrender.com/api/grievances", {
         headers: {
           Authorization: `Bearer ${token}`
         }
@@ -38,7 +38,7 @@ function Dashboard() {
   const addGrievance = async () => {
     try {
       await axios.post(
-        "http://localhost:5000/api/grievances",
+        "https://student-grievance-system-vpsy.onrender.com/api/grievances",
         { title, description },
         {
           headers: {
@@ -57,7 +57,7 @@ function Dashboard() {
   // DELETE
   const deleteGrievance = async (id) => {
     try {
-      await axios.delete(`http://localhost:5000/api/grievances/${id}`, {
+      await axios.delete(`https://student-grievance-system-vpsy.onrender.com/api/grievances/${id}`, {
         headers: {
           Authorization: `Bearer ${token}`
         }
@@ -77,7 +77,7 @@ const updateGrievance = async (id, oldTitle, oldDesc) => {
 
   try {
     await axios.put(
-      `http://localhost:5000/api/grievances/${id}`,
+      `https://student-grievance-system-vpsy.onrender.com/api/grievances/${id}`,
       { title: newTitle, description: newDesc },
       {
         headers: {
